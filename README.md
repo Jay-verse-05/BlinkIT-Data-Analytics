@@ -99,10 +99,10 @@ Open `BlinkIT.ipynb` and run the cells.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Jayashree**
 
 - GitHub: [Your GitHub Profile](https://github.com/your-username)
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+
